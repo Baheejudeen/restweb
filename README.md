@@ -1,5 +1,5 @@
-# Ex.07 Restaurant Website
-## Date:
+# Ex.05 Restaurant Website
+## Date:06/12/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -28,6 +28,7 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
+```
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Administration</title><link rel="stylesheet" href="style.css"></head><body>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
@@ -466,33 +467,33 @@ body {
         height: 120px;
     }
 
-    .navbar {
+.navbar {
         width: 94%;
         flex-wrap: wrap;
         border-radius: 14px;
         margin-bottom: 24px;
     }
 
-    .navbar a {
+.navbar a {
         font-size: 15px;
         padding: 7px 9px;
     }
 
-    .container {
+.container {
         width: 94%;
     }
 
-    .home-cards,
+.home-cards,
     .menu-grid,
     .team-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .contact-layout {
+.contact-layout {
         grid-template-columns: 1fr;
     }
 
-    .hero {
+.hero {
         min-height: 300px;
     }
 }
@@ -503,47 +504,48 @@ body {
         letter-spacing: 3px;
     }
 
-    .brand-mark {
+   .brand-mark {
         font-size: 45px;
     }
 
-    .navbar {
+  .navbar {
         justify-content: center;
     }
-
     .navbar a {
         font-size: 13px;
     }
-
     .home-cards,
     .menu-grid,
     .team-grid {
         grid-template-columns: 1fr;
     }
-
     .feature-card img,
     .food-card img {
         height: 210px;
     }
-
     .hero {
         padding: 30px 7%;
     }
-
     .hero h1 {
         font-size: 37px;
     }
-
     .page-heading h1 {
         font-size: 35px;
     }
 
-    .team-card img {
+.team-card img {
         height: 280px;
     }
 }
-## OUTPUT:
 
+```
+## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 215033" src="https://github.com/user-attachments/assets/95cb0513-eb82-41d1-9beb-7020c4c5d167" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 215016" src="https://github.com/user-attachments/assets/91d07e09-d8a6-496b-b74e-7e95d86f4186" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 215043" src="https://github.com/user-attachments/assets/0a8cbb64-6deb-4c1d-aec0-3d5b10b522f9" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 215056" src="https://github.com/user-attachments/assets/6681e354-2583-45d1-a7db-de197cd29b79" />
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
+
